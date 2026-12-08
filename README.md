@@ -135,7 +135,7 @@ Página criada na estrutura do projeto, ainda sem desenvolvimento.
 
 **Arquivos:** `membros.html` e `membros.css`
 
-**Status:** ✅ Concluída
+**Status:** 🔄 Em andamento
 
 Página destinada à apresentação dos integrantes da comunidade.
 
