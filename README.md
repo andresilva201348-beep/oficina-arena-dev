@@ -197,7 +197,7 @@ As abas foram estruturadas utilizando HTML e CSS, sem necessidade de JavaScript 
 | Login | ✅ Concluída |
 | Cadastro | ✅ Concluída |
 | Dashboard | ⬜ Vazia |
-| Membros | ✅ Concluída |
+| Membros | 🔄 Em andamento|
 | Projetos | ⬜ Vazia |
 | Tarefas | ⬜ Vazia |
 | Perfil | ✅ Concluída |
