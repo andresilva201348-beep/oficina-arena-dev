@@ -1,3 +1,4 @@
+
 /* RESET */
 * {
     margin: 0;
@@ -22,7 +23,6 @@
 /* TÍTULO */
 .sidebar-title {
     font-size: 20px;
-
 }
 
 .sidebar-title span {
@@ -87,7 +87,7 @@
 
 /* EFEITO AO PASSAR O MOUSE */
 .sidebar-link:hover {
-    background-color: #1e293b;
+    background-color: #f8510a;
     border-radius: 8px;
 }
 
@@ -103,7 +103,6 @@
 /* RODAPÉ */
 .sidebar-footer {
     margin-top: auto;
-
     display: flex;
     align-items: center;
     white-space: nowrap;
@@ -142,20 +141,22 @@
     cursor: pointer;
 }
 
+/* CONTEÚDO PRINCIPAL */
 main {
     margin-left: 240px;
     padding: 30px;
     min-height: 100vh;
 }
 
+/* CABEÇALHO DO PERFIL */
 .profile-header {
     display: flex;
     white-space: nowrap;
     gap: 30px;
     margin: 0px 40px 20px;
-
 }
 
+/* BORDA DA FOTO */
 .profile-border {
     width: 120px;
     height: 120px;
@@ -170,6 +171,7 @@ main {
             #e79521);
 }
 
+/* FOTO DO PERFIL */
 .profile-border img {
     width: 100%;
     height: 100%;
@@ -177,13 +179,14 @@ main {
     border-radius: 50%;
     border: 3px solid #041e5c;
     display: block;
+
     background: linear-gradient(135deg,
             #8e0ee4,
             #747070,
             #ab5e00);
-
 }
 
+/* INFORMAÇÕES DO PERFIL */
 .profile-details {
     color: #dcdcdc;
     font-size: 20px;
@@ -191,9 +194,9 @@ main {
 
 .profile-details span {
     color: #0e4ad8;
-
 }
 
+/* STATUS */
 .profile-status {
     display: flex;
     align-items: center;
@@ -205,6 +208,7 @@ main {
     margin-top: 5px;
 }
 
+/* INDICADOR ONLINE */
 .status-dot {
     width: 9px;
     height: 9px;
@@ -212,6 +216,7 @@ main {
     border-radius: 50%;
 }
 
+/* BOTÃO EDITAR */
 .btn-edit {
     display: flex;
     align-items: center;
@@ -225,7 +230,6 @@ main {
     color: #fff;
     border-radius: 8px;
     cursor: pointer;
-
 }
 
 .btn-edit:hover {
@@ -233,8 +237,7 @@ main {
     transition: 0.3s;
 }
 
-
-
+/* ESTATÍSTICAS */
 .profile-stats {
     display: flex;
     width: 100%;
@@ -253,19 +256,149 @@ main {
     padding: 5px;
 }
 
-/* Primeira divisão */
+/* PRIMEIRA DIVISÃO */
 .stat-item:nth-child(1) {
     text-align: center;
 }
 
-/* Segunda divisão */
+/* SEGUNDA DIVISÃO */
 .stat-item:nth-child(2) {
     text-align: center;
     border-left: 1px solid #054376;
     border-right: 1px solid #054376;
 }
 
-/* Terceira divisão */
+/* TERCEIRA DIVISÃO */
 .stat-item:nth-child(3) {
     text-align: center;
+}
+
+/* HABILIDADES */
+.profile-habilidades {
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+/* LISTA DE HABILIDADES */
+.habilidades-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 10px;
+}
+
+.habilidades-lista span {
+    width: auto;
+    border: 1px solid #054376;
+    border-radius: 10px;
+    background: #054376;
+    padding: 3px;
+}
+
+/* ABAS */
+.tabs {
+    display: flex;
+    gap: 40px;
+    font-size: 30px;
+    padding: 10px 40px;
+}
+
+/* ESCONDE OS RADIOS */
+.profile-tabs > input[type="radio"] {
+    display: none;
+}
+
+/* LABELS CLICÁVEIS */
+.tabs label {
+    cursor: pointer;
+    padding-bottom: 6px;
+    border-bottom: 3px solid transparent;
+}
+
+/* ABA ATIVA */
+#projetos:checked ~ .tabs label[for="projetos"],
+#atividades:checked ~ .tabs label[for="atividades"],
+#conquistas:checked ~ .tabs label[for="conquistas"] {
+    color: #0e4ad8;
+    border-bottom-color: #0e4ad8;
+}
+
+/* ESCONDE TODOS OS CONTEÚDOS */
+.conteudo-projeto,
+.conteudo-atividades,
+.conteudo-conquistas {
+    display: none;
+}
+
+/* MOSTRA SOMENTE O CONTEÚDO DA ABA SELECIONADA */
+#projetos:checked ~ .conteudo-projeto,
+#atividades:checked ~ .conteudo-atividades,
+#conquistas:checked ~ .conteudo-conquistas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ITENS DOS PROJETOS */
+.projeto-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #054376;
+    border-radius: 8px;
+    background: #042948;
+    padding: 10px;
+}
+
+/* IMAGENS DOS PROJETOS */
+.projeto-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* NOME DOS PROJETOS */
+.projeto-item h3 {
+    margin-right: auto;
+}
+
+/* STATUS DOS PROJETOS */
+.projeto-status {
+    background-color: #164b36;
+    color: #36d995;
+    padding: 5px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* BARRA DE PROGRESSO */
+.projeto-progresso {
+    width: 180px;
+    height: 8px;
+    background: #26364a;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+/* PREENCHIMENTO DA BARRA */
+.progresso-preenchido {
+    height: 100%;
+    background: #20b879;
+    border-radius: 10px;
+}
+
+/* PORCENTAGEM */
+.projeto-porcentagem {
+    width: 45px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+/* STATUS PENDENTE */
+.projeto-status.pendente {
+    background-color: #493914;
+    color: #ffc857;
 }

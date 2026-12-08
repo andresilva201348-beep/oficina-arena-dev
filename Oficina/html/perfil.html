@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -82,10 +83,12 @@
         <footer class="sidebar-footer">
 
             <img src="../assets/foto perfil.jpg" alt="Foto de perfil">
-<div>
-            <h2>André Rafael</h2>
-            <span>@andre.dev</span>
-</div>
+
+            <div>
+                <h2>André Rafael</h2>
+                <span>@andre.dev</span>
+            </div>
+
             <button type="button" class="settings-button" aria-label="Configurações">
                 <span class="material-symbols-outlined">settings</span>
             </button>
@@ -95,14 +98,16 @@
     </aside>
 
     <main>
+
+        <!-- CABEÇALHO DO PERFIL -->
         <header class="profile-header">
 
             <div class="profile-border">
-                <img src="../assets/foto perfil.jpg" alt="imagem">
+                <img src="../assets/foto perfil.jpg" alt="Foto de André Rafael">
             </div>
 
-
             <div class="profile-details">
+
                 <h2>André Rafael</h2>
                 <span>@andre.dev</span>
 
@@ -110,18 +115,20 @@
                     <span class="status-dot"></span>
                     <p>Online</p>
                 </div>
+
                 <p>
                     Desenvolvedor em constante <br> evolução.
                     Apaixonado por tecnologia, jogos e boas ideias.<br>
                     Juntos somos mais fortes! 💪
                 </p>
+
             </div>
 
-
-
             <button class="btn-edit">Editar Perfil</button>
+
         </header>
 
+        <!-- ESTATÍSTICAS -->
         <div class="profile-stats">
 
             <div class="stat-item">
@@ -141,12 +148,129 @@
 
         </div>
 
-        <div>
-            minha abilidades
+        <!-- HABILIDADES -->
+        <div class="profile-habilidades">
+            Minhas habilidades
         </div>
+
+        <div class="habilidades-lista">
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Node.js</span>
+            <span>React</span>
+            <span>Git</span>
+
+        </div>
+
+        <!-- ABAS DO PERFIL -->
+        <section class="profile-tabs">
+
+            <!-- CONTROLES DAS ABAS -->
+            <input type="radio" name="tab" id="projetos" checked>
+            <input type="radio" name="tab" id="atividades">
+            <input type="radio" name="tab" id="conquistas">
+
+            <!-- NAVEGAÇÃO DAS ABAS -->
+            <div class="tabs">
+
+                <label for="projetos">Projetos</label>
+
+                <label for="atividades">Atividades</label>
+
+                <label for="conquistas">Conquistas</label>
+
+            </div>
+
+            <!-- CONTEÚDO DOS PROJETOS -->
+            <div class="conteudo-projeto">
+
+                <div class="projeto-item">
+
+                    <img src="../assets/logo arena.png" alt="Logo Arena Dev">
+
+                    <h3>Oficina Arena Dev</h3>
+
+                    <span class="projeto-status">Em andamento</span>
+
+                    <div class="projeto-progresso">
+                        <div class="progresso-preenchido" style="width: 60%"></div>
+                    </div>
+
+                    <span class="projeto-porcentagem">60%</span>
+
+                </div>
+
+                <div class="projeto-item">
+
+                    <img src="../assets/burger.png" alt="Logo Dev Burger">
+
+                    <h3>Dev Burger</h3>
+
+                    <span class="projeto-status">Em andamento</span>
+
+                    <div class="projeto-progresso">
+                        <div class="progresso-preenchido" style="width: 41%"></div>
+                    </div>
+
+                    <span class="projeto-porcentagem">41%</span>
+
+                </div>
+
+                <div class="projeto-item">
+
+                    <img src="../assets/logo chocolate.png" alt="Logo Chocolate 2.0">
+
+                    <h3>Chocolate 2.0</h3>
+
+                    <span class="projeto-status pendente">Pendente</span>
+
+                    <div class="projeto-progresso">
+                        <div class="progresso-preenchido" style="width: 10%"></div>
+                    </div>
+
+                    <span class="projeto-porcentagem">10%</span>
+
+                </div>
+
+            </div>
+
+            <!-- CONTEÚDO DAS ATIVIDADES -->
+            <div class="conteudo-atividades">
+
+                <!-- Conteúdo das atividades virá aqui -->
+
+            </div>
+
+            <!-- CONTEÚDO DAS CONQUISTAS -->
+            <div class="conteudo-conquistas">
+
+                <!-- Conteúdo das conquistas virá aqui -->
+
+            </div>
+
+        </section>
 
     </main>
 
 </body>
 
 </html>
+Atualização da página de perfil
+
+Organizei a estrutura HTML da página de perfil.
+
+Implementei as abas Projetos, Atividades e Conquistas.
+
+Adicionei a navegação entre as abas utilizando HTML e CSS, sem JavaScript.
+
+Ajustei o destaque visual da aba selecionada.
+
+Corrigi nomes de classes no HTML e CSS.
+
+Padronizei a escrita dos nomes das tecnologias.
+
+Ajustei caminhos de imagens dos projetos.
+
+Organizei os estilos CSS, mantendo a identidade visual da página.
