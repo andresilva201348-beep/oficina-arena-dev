@@ -1,4 +1,3 @@
-
 /* RESET */
 * {
     margin: 0;
@@ -304,7 +303,7 @@ main {
 }
 
 /* ESCONDE OS RADIOS */
-.profile-tabs > input[type="radio"] {
+.profile-tabs>input[type="radio"] {
     display: none;
 }
 
@@ -316,9 +315,9 @@ main {
 }
 
 /* ABA ATIVA */
-#projetos:checked ~ .tabs label[for="projetos"],
-#atividades:checked ~ .tabs label[for="atividades"],
-#conquistas:checked ~ .tabs label[for="conquistas"] {
+#projetos:checked~.tabs label[for="projetos"],
+#atividades:checked~.tabs label[for="atividades"],
+#conquistas:checked~.tabs label[for="conquistas"] {
     color: #0e4ad8;
     border-bottom-color: #0e4ad8;
 }
@@ -328,12 +327,13 @@ main {
 .conteudo-atividades,
 .conteudo-conquistas {
     display: none;
+
 }
 
 /* MOSTRA SOMENTE O CONTEÚDO DA ABA SELECIONADA */
-#projetos:checked ~ .conteudo-projeto,
-#atividades:checked ~ .conteudo-atividades,
-#conquistas:checked ~ .conteudo-conquistas {
+#projetos:checked~.conteudo-projeto,
+#atividades:checked~.conteudo-atividades,
+#conquistas:checked~.conteudo-conquistas {
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -401,4 +401,66 @@ main {
 .projeto-status.pendente {
     background-color: #493914;
     color: #ffc857;
+}
+
+.atividade-item {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.atividade-tarefa {
+    width: 100%;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #054376;
+    border-radius: 8px;
+    background: #042948;
+    box-sizing: border-box;
+}
+
+.atividade-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.atividade-texto p {
+    margin: 0;
+}
+
+.icone-atividade-verde,
+.icone-atividade-azul,
+.icone-atividade-amarelo {
+    font-size: 35px;
+    border-radius: 30%;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    padding: 10px;
+    
+
+}
+
+.icone-atividade-verde {
+    border: 2px solid #077605;
+    background-color: #077605;
+}
+
+.icone-atividade-azul {
+    border: 2px solid #050f84;
+    background-color: #050f84;
+}
+
+.icone-atividade-amarelo {
+    border: 2px solid #746c02;
+    background-color: #746c02;
+}
+
+.atividade-hora {
+    color: #888;
+    font-size: 14px;
 }
