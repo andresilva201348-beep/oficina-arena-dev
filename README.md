@@ -165,7 +165,7 @@ Página criada na estrutura do projeto, ainda sem desenvolvimento.
 
 **Arquivos:** `perfil.html` e `perfil.css`
 
-**Status:** ✅ Concluída
+**Status:** 🔄 Em andamento
 
 Página de perfil do usuário, com estrutura visual desenvolvida e organizada.
 
