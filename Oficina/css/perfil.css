@@ -416,11 +416,14 @@ main {
     min-height: 50px;
     display: flex;
     align-items: center;
-    gap: 12px;
-    border: 1px solid #054376;
+    gap: 10px;
+
     border-radius: 8px;
-    background: #042948;
-    box-sizing: border-box;
+    padding: auto 10px;
+    background: linear-gradient(135deg,
+            #054376,
+            #011d38,
+            #01172C);
 }
 
 .atividade-texto {
@@ -441,13 +444,13 @@ main {
     box-sizing: border-box;
     flex-shrink: 0;
     padding: 10px;
-    
+
 
 }
 
 .icone-atividade-verde {
-    border: 2px solid #077605;
-    background-color: #077605;
+    border: 2px solid #07b004;
+    background-color: #07b004;
 }
 
 .icone-atividade-azul {
@@ -463,4 +466,113 @@ main {
 .atividade-hora {
     color: #888;
     font-size: 14px;
+}
+
+
+
+.conteudo-conquistas {}
+
+/* CABEÇALHO */
+.conquistas-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.simbolo-conquista {
+    font-size: 40px;
+    color: #ffffff;
+    background: #f5c518;
+    border-radius: 60%;
+}
+
+.conquistas-contagem {
+    color: #239c2d;
+    font-weight: bold;
+    border: 1px solid #239c2d;
+    border-radius: 8px;
+    background: #042948;
+    padding: 2px 7px;
+}
+
+/* ORGANIZAÇÃO DOS CARDS */
+.conquistas-card {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+/* CARD INDIVIDUAL */
+.conquista-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    border: 1px solid #054376;
+    border-radius: 8px;
+    padding: 10px;
+    height: 200px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg,
+        #054376,
+        #011d38,
+        #01172C
+    );
+}
+
+.conquista-item h3 {
+    text-align: center;
+    font-size: 18px;
+}
+
+.item-data {
+  
+    text-align: center;
+    color: #98f499d7;
+}
+
+/* IMAGENS */
+.conquistas-card img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* ÍCONES */
+.Primeiro-Projeto-icons {
+    background:#067aac;
+    border-radius: 50%;
+    font-size: 50px;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.simbolo-icons {
+    
+    font-size: 60px;
+    line-height: 1;
+    color: #777777;
+}
+
+/* PRIMEIRA CONQUISTA */
+.primeiro-commit img {
+    border: 2px solid #9f7b03;
+    background: linear-gradient(135deg,
+        #9f7b03,
+        #e5c100,
+        #9f7b03
+    );
+}
+
+/* CONQUISTA BLOQUEADA */
+.conquista-item.bloqueada {
+    background: #cfc8c88f;
+}
+
+.conquista-item.bloqueada span {
+    color: #e2dfdf;
 }
